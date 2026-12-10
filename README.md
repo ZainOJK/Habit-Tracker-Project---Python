@@ -33,3 +33,4 @@ Everything stays on your PC. Nothing is sent online. The camera is optional, onl
 
 ## Licence
 Personal use only.
+> 🚧 Work in progress. New features are added now and then, so check back for updates.
