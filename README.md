@@ -1,4 +1,3 @@
-Here is an updated README to paste over the old one. It only lists what exists now.
 
 # HabitTracker
 
